@@ -1,0 +1,471 @@
+{
+ "boards": {
+  "A": "Carrinhos e brinquedos de controle remoto",
+  "B": "Brinquedos educativos e musicais",
+  "C": "Brincadeiras de faz de conta",
+  "D": "Brinquedos para bebês e primeira infância",
+  "E": "Presentes de Natal para crianças"
+ },
+ "board_ids": {},
+ "pins": [
+  {
+   "n": 36,
+   "board": "A",
+   "title": "Carrinho 4x4 de controle remoto | Ideia de presente infantil",
+   "description": "Carrinho 4x4 de controle remoto. Encara pedra, cascalho, terra e até água! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Carrinho 4x4 de controle remoto. Encara pedra, cascalho, terra e até água!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_36.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/36.html"
+  },
+  {
+   "n": 47,
+   "board": "B",
+   "title": "Blocos de montar com trenzinhos | Ideia de presente infantil",
+   "description": "Blocos de montar com trenzinhos. São 130 peças pra criar e brincar sem parar! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Blocos de montar com trenzinhos. São 130 peças pra criar e brincar sem parar!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_47.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/47.html"
+  },
+  {
+   "n": 39,
+   "board": "C",
+   "title": "Cachorro robô interativo | Ideia de presente infantil",
+   "description": "Cachorrinho robô interativo. Acende as luzes, dança e canta! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Cachorrinho robô interativo. Acende as luzes, dança e canta!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_39.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/39.html"
+  },
+  {
+   "n": 42,
+   "board": "D",
+   "title": "Tapete de atividades musical | Ideia de presente infantil",
+   "description": "Tapete de atividades musical. Piano, brinquedos pendurados e muita cor pro bebê! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Tapete de atividades musical. Piano, brinquedos pendurados e muita cor pro bebê!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_42.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/42.html"
+  },
+  {
+   "n": 53,
+   "board": "E",
+   "title": "Patins arco-íris com luz de LED | Ideia de presente infantil",
+   "description": "Patins infantil arco-íris com rodinhas que acendem. Tamanho ajustável que acompanha o pé! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Patins infantil arco-íris com rodinhas que acendem. Tamanho ajustável que acompanha o pé!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_53.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/53.html"
+  },
+  {
+   "n": 37,
+   "board": "A",
+   "title": "Carrinho acrobático de controle remoto | Ideia de presente infantil",
+   "description": "Carrinho acrobático de controle remoto. Gira 360°, tem luzes e rodas que deslizam pra todo lado! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Carrinho acrobático de controle remoto. Gira 360°, tem luzes e rodas que deslizam pra todo lado!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_37.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/37.html"
+  },
+  {
+   "n": 48,
+   "board": "B",
+   "title": "Kit montessori 6 em 1 | Ideia de presente infantil",
+   "description": "Kit montessori com 6 brinquedos de madeira. Xilofone, aramado e jogo de encaixe num só presente! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Kit montessori com 6 brinquedos de madeira. Xilofone, aramado e jogo de encaixe num só presente!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_48.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/48.html"
+  },
+  {
+   "n": 40,
+   "board": "C",
+   "title": "Kit cozinha infantil | Ideia de presente infantil",
+   "description": "Kit cozinha infantil. Batedeira, liquidificador e muito mais pra brincar de chef! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Kit cozinha infantil. Batedeira, liquidificador e muito mais pra brincar de chef!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_40.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/40.html"
+  },
+  {
+   "n": 45,
+   "board": "D",
+   "title": "Mesa de atividades musical | Ideia de presente infantil",
+   "description": "Mesa de atividades com luzes e músicas. O bebê aperta, gira e se diverte! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Mesa de atividades com luzes e músicas. O bebê aperta, gira e se diverte!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_45.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/45.html"
+  },
+  {
+   "n": 63,
+   "board": "E",
+   "title": "Cesta de basquete infantil | Ideia de presente infantil",
+   "description": "Cesta de basquete infantil. Com bolinhas pra treinar a mira! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Cesta de basquete infantil. Com bolinhas pra treinar a mira!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_63.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/63.html"
+  },
+  {
+   "n": 41,
+   "board": "A",
+   "title": "Pista dinossauro com looping | Ideia de presente infantil",
+   "description": "Pista de dinossauro com looping. O carrinho acende e corre pela pista! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Pista de dinossauro com looping. O carrinho acende e corre pela pista!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_41.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/41.html"
+  },
+  {
+   "n": 49,
+   "board": "B",
+   "title": "Teclado musical com microfone | Ideia de presente infantil",
+   "description": "Teclado musical com microfone. 32 teclas pra tocar e cantar junto! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Teclado musical com microfone. 32 teclas pra tocar e cantar junto!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_49.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/49.html"
+  },
+  {
+   "n": 44,
+   "board": "C",
+   "title": "Kit médico infantil | Ideia de presente infantil",
+   "description": "Kit médico completinho na maleta. Estetoscópio, bebê e até dentinho pra escovar! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Kit médico completinho na maleta. Estetoscópio, bebê e até dentinho pra escovar!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_44.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/44.html"
+  },
+  {
+   "n": 46,
+   "board": "D",
+   "title": "Bicicleta de equilíbrio 4 rodas | Ideia de presente infantil",
+   "description": "Bicicleta de equilíbrio sem pedal. Quatro rodinhas pra criança ganhar confiança e se equilibrar! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Bicicleta de equilíbrio sem pedal. Quatro rodinhas pra criança ganhar confiança e se equilibrar!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_46.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/46.html"
+  },
+  {
+   "n": 66,
+   "board": "E",
+   "title": "Dinossauro tricerátops com luz e som | Ideia de presente infantil",
+   "description": "Dinossauro que anda sozinho com luz e som. Diversão garantida! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Dinossauro que anda sozinho com luz e som. Diversão garantida!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_66.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/66.html"
+  },
+  {
+   "n": 43,
+   "board": "A",
+   "title": "Helicóptero controlado pela mão | Ideia de presente infantil",
+   "description": "Helicóptero que voa com o movimento da mão. Controle no pulso! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Helicóptero que voa com o movimento da mão. Controle no pulso!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_43.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/43.html"
+  },
+  {
+   "n": 54,
+   "board": "B",
+   "title": "Telescópio infantil com tripé | Ideia de presente infantil",
+   "description": "Telescópio infantil com tripé. Pra observar a lua e as estrelas de pertinho! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Telescópio infantil com tripé. Pra observar a lua e as estrelas de pertinho!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_54.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/54.html"
+  },
+  {
+   "n": 51,
+   "board": "C",
+   "title": "Caixa registradora mercadinho | Ideia de presente infantil",
+   "description": "Caixa registradora de brinquedo com som e luz. Pra brincar de mercadinho com as comidinhas! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Caixa registradora de brinquedo com som e luz. Pra brincar de mercadinho com as comidinhas!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_51.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/51.html"
+  },
+  {
+   "n": 50,
+   "board": "D",
+   "title": "Luminária projetora céu estrelado | Ideia de presente infantil",
+   "description": "Luminária que transforma o quarto num céu estrelado. A hora de dormir fica mágica! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Luminária que transforma o quarto num céu estrelado. A hora de dormir fica mágica!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_50.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/50.html"
+  },
+  {
+   "n": 76,
+   "board": "E",
+   "title": "Pônei de balanço de pelúcia | Ideia de presente infantil",
+   "description": "Cavalinho de balanço de pelúcia. Com rédea e base de madeira! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Cavalinho de balanço de pelúcia. Com rédea e base de madeira!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_76.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/76.html"
+  },
+  {
+   "n": 52,
+   "board": "A",
+   "title": "Escavadeira de controle remoto | Ideia de presente infantil",
+   "description": "Escavadeira de controle remoto que solta fumaça. Gira, tem luz e som! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Escavadeira de controle remoto que solta fumaça. Gira, tem luz e som!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_52.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/52.html"
+  },
+  {
+   "n": 57,
+   "board": "B",
+   "title": "Livro interativo bilíngue sonoro | Ideia de presente infantil",
+   "description": "Livro interativo que fala inglês e português. É só tocar pra ouvir e aprender! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Livro interativo que fala inglês e português. É só tocar pra ouvir e aprender!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_57.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/57.html"
+  },
+  {
+   "n": 59,
+   "board": "C",
+   "title": "Carrinho de boneca dobrável | Ideia de presente infantil",
+   "description": "Carrinho de boneca dobrável. Leve e colorido pra passear com a boneca! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Carrinho de boneca dobrável. Leve e colorido pra passear com a boneca!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_59.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/59.html"
+  },
+  {
+   "n": 55,
+   "board": "D",
+   "title": "Barraca com túnel e piscina 3 em 1 | Ideia de presente infantil",
+   "description": "Barraca com túnel e piscina de bolinhas. Três brincadeiras em um só presente! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Barraca com túnel e piscina de bolinhas. Três brincadeiras em um só presente!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_55.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/55.html"
+  },
+  {
+   "n": 79,
+   "board": "E",
+   "title": "Patins inline infantil | Ideia de presente infantil",
+   "description": "Patins inline infantil. Tamanho ajustável que acompanha o crescimento! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Patins inline infantil. Tamanho ajustável que acompanha o crescimento!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_79.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/79.html"
+  },
+  {
+   "n": 56,
+   "board": "A",
+   "title": "Caminhão bombeiro controle remoto | Ideia de presente infantil",
+   "description": "Caminhão de bombeiro de controle remoto. A escada sobe e a bateria é recarregável! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Caminhão de bombeiro de controle remoto. A escada sobe e a bateria é recarregável!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_56.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/56.html"
+  },
+  {
+   "n": 58,
+   "board": "B",
+   "title": "Bateria infantil com banquinho | Ideia de presente infantil",
+   "description": "Bateria infantil completa com banquinho. Pedal, prato e baquetas pro pequeno roqueiro! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Bateria infantil completa com banquinho. Pedal, prato e baquetas pro pequeno roqueiro!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_58.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/58.html"
+  },
+  {
+   "n": 61,
+   "board": "C",
+   "title": "Câmera infantil digital | Ideia de presente infantil",
+   "description": "Câmera infantil que tira foto de verdade. E ainda filma! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Câmera infantil que tira foto de verdade. E ainda filma!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_61.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/61.html"
+  },
+  {
+   "n": 65,
+   "board": "D",
+   "title": "Luminária projetora com música | Ideia de presente infantil",
+   "description": "Luminária projetora com música. Estrelas coloridas pra acalmar na hora de dormir! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Luminária projetora com música. Estrelas coloridas pra acalmar na hora de dormir!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_65.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/65.html"
+  },
+  {
+   "n": 83,
+   "board": "E",
+   "title": "Mochila rodinha astronauta | Ideia de presente infantil",
+   "description": "Mochila de rodinhas de astronauta. Alça com regulagem de altura! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Mochila de rodinhas de astronauta. Alça com regulagem de altura!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_83.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/83.html"
+  },
+  {
+   "n": 60,
+   "board": "A",
+   "title": "Trem elétrico 62 cm | Ideia de presente infantil",
+   "description": "Trem elétrico de 62 cm. Vagões conectados que andam pela casa toda! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Trem elétrico de 62 cm. Vagões conectados que andam pela casa toda!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_60.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/60.html"
+  },
+  {
+   "n": 67,
+   "board": "B",
+   "title": "Quebra-cabeça monta cara magnético | Ideia de presente infantil",
+   "description": "Quebra-cabeça magnético de montar carinhas. De madeira e cheio de criatividade! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Quebra-cabeça magnético de montar carinhas. De madeira e cheio de criatividade!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_67.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/67.html"
+  },
+  {
+   "n": 62,
+   "board": "C",
+   "title": "Bancada de ferramentas com furadeira | Ideia de presente infantil",
+   "description": "Maleta que vira bancada de ferramentas. Com furadeira pro pequeno construtor! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Maleta que vira bancada de ferramentas. Com furadeira pro pequeno construtor!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_62.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/62.html"
+  },
+  {
+   "n": 68,
+   "board": "D",
+   "title": "Motoca carrinho sem pedal | Ideia de presente infantil",
+   "description": "Motoca carrinho sem pedal. A criança empurra com os pezinhos e se diverte! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Motoca carrinho sem pedal. A criança empurra com os pezinhos e se diverte!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_68.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/68.html"
+  },
+  {
+   "n": 86,
+   "board": "E",
+   "title": "Urso de pelúcia gigante 1,10 m | Ideia de presente infantil",
+   "description": "Urso de pelúcia gigante de 1,10 m. Fofinho, com laço, perfeito pra abraçar! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Urso de pelúcia gigante de 1,10 m. Fofinho, com laço, perfeito pra abraçar!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_86.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/86.html"
+  },
+  {
+   "n": 64,
+   "board": "A",
+   "title": "Kit 4 caminhões de construção | Ideia de presente infantil",
+   "description": "Kit com 4 caminhões de construção. É só empurrar que eles saem andando! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Kit com 4 caminhões de construção. É só empurrar que eles saem andando!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_64.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/64.html"
+  },
+  {
+   "n": 69,
+   "board": "B",
+   "title": "Teclado rosa com microfone | Ideia de presente infantil",
+   "description": "Teclado rosa com microfone. Toca músicas e ainda dá pra cantar junto! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Teclado rosa com microfone. Toca músicas e ainda dá pra cantar junto!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_69.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/69.html"
+  },
+  {
+   "n": 81,
+   "board": "C",
+   "title": "Bancada de ferramentas 3 em 1 | Ideia de presente infantil",
+   "description": "Bancada de ferramentas 3 em 1. São 31 peças pro pequeno construtor! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Bancada de ferramentas 3 em 1. São 31 peças pro pequeno construtor!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_81.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/81.html"
+  },
+  {
+   "n": 70,
+   "board": "D",
+   "title": "Cercadinho bebê grande | Ideia de presente infantil",
+   "description": "Cercadinho grande pro bebê. Rede de proteção e muito espaço pra brincar seguro! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Cercadinho grande pro bebê. Rede de proteção e muito espaço pra brincar seguro!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_70.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/70.html"
+  },
+  {
+   "n": 71,
+   "board": "A",
+   "title": "Helicóptero de blocos 300 peças | Ideia de presente infantil",
+   "description": "Helicóptero de blocos de montar. São 300 peças pra montar com calma! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Helicóptero de blocos de montar. São 300 peças pra montar com calma!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_71.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/71.html"
+  },
+  {
+   "n": 72,
+   "board": "B",
+   "title": "Torre de equilíbrio colorida | Ideia de presente infantil",
+   "description": "Jogo da torre de equilíbrio. Tira um bloco sem deixar a torre cair! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Jogo da torre de equilíbrio. Tira um bloco sem deixar a torre cair!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_72.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/72.html"
+  },
+  {
+   "n": 84,
+   "board": "C",
+   "title": "Cachorro interativo | Ideia de presente infantil",
+   "description": "Cachorrinho interativo. Anda, late e vem com coleirinha! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Cachorrinho interativo. Anda, late e vem com coleirinha!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_84.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/84.html"
+  },
+  {
+   "n": 73,
+   "board": "D",
+   "title": "Velotrol dinossauro | Ideia de presente infantil",
+   "description": "Velotrol de dinossauro com pedal. Colorido e resistente pra pedalar pela casa! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Velotrol de dinossauro com pedal. Colorido e resistente pra pedalar pela casa!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_73.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/73.html"
+  },
+  {
+   "n": 75,
+   "board": "A",
+   "title": "Carro de corrida de blocos | Ideia de presente infantil",
+   "description": "Carro de corrida de blocos de montar. Depois de montado, é só puxar pra trás e soltar! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Carro de corrida de blocos de montar. Depois de montado, é só puxar pra trás e soltar!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_75.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/75.html"
+  },
+  {
+   "n": 77,
+   "board": "B",
+   "title": "Lousa infantil com cavalete | Ideia de presente infantil",
+   "description": "Lousa infantil com cavalete. Tem ábaco, relógio e canetas pra desenhar e aprender! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Lousa infantil com cavalete. Tem ábaco, relógio e canetas pra desenhar e aprender!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_77.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/77.html"
+  },
+  {
+   "n": 78,
+   "board": "D",
+   "title": "Gangorra cavalinho | Ideia de presente infantil",
+   "description": "Gangorra cavalinho de balanço. De plástico resistente, pra dentro ou fora de casa! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Gangorra cavalinho de balanço. De plástico resistente, pra dentro ou fora de casa!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_78.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/78.html"
+  },
+  {
+   "n": 85,
+   "board": "A",
+   "title": "Garagem 3 andares com pista | Ideia de presente infantil",
+   "description": "Garagem de 3 andares com pista. Os carrinhos descem pela rampa em espiral! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Garagem de 3 andares com pista. Os carrinhos descem pela rampa em espiral!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_85.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/85.html"
+  },
+  {
+   "n": 80,
+   "board": "B",
+   "title": "Mesinha alfabeto com cadeira | Ideia de presente infantil",
+   "description": "Mesinha educativa com cadeira. Alfabeto ilustrado e fácil de montar! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Mesinha educativa com cadeira. Alfabeto ilustrado e fácil de montar!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_80.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/80.html"
+  },
+  {
+   "n": 87,
+   "board": "A",
+   "title": "Escavadeira de montar | Ideia de presente infantil",
+   "description": "Escavadeira gigante pra criança andar. A pá se mexe de verdade! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Escavadeira gigante pra criança andar. A pá se mexe de verdade!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_87.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/87.html"
+  },
+  {
+   "n": 82,
+   "board": "B",
+   "title": "Microscópio infantil | Ideia de presente infantil",
+   "description": "Microscópio infantil. Vem com lâminas e suporte pra celular! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Microscópio infantil. Vem com lâminas e suporte pra celular!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_82.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/82.html"
+  },
+  {
+   "n": 88,
+   "board": "B",
+   "title": "Livro sonoro capa dura | Ideia de presente infantil",
+   "description": "Livro sonoro de capa dura. Animais e veículos pra ouvir e aprender! Ideia de presente de Natal para crianças. Veja o produto na Shopee pelo link. Link de afiliado.",
+   "alt_text": "Livro sonoro de capa dura. Animais e veículos pra ouvir e aprender!",
+   "image_url": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/pins/pin_88.jpg",
+   "link": "https://achadinhosdeinfancia-ai.github.io/achadinhos-reels/p/88.html"
+  }
+ ]
+}
