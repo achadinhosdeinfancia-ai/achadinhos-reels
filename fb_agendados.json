@@ -1,14 +1,6 @@
 {
  "agendados_no_facebook": [
   {
-   "n": 4,
-   "quando_utc": "2026-12-10T15:00:00Z"
-  },
-  {
-   "n": 5,
-   "quando_utc": "2026-12-10T21:00:00Z"
-  },
-  {
    "n": 7,
    "quando_utc": "2026-12-11T15:00:00Z"
   },
@@ -91,17 +83,41 @@
   {
    "n": 34,
    "quando_utc": "2026-12-21T15:00:00Z"
+  },
+  {
+   "n": 35,
+   "quando_utc": "2026-12-21T21:00:00Z"
+  },
+  {
+   "n": 36,
+   "quando_utc": "2026-12-22T15:00:00Z"
+  },
+  {
+   "n": 37,
+   "quando_utc": "2026-12-22T21:00:00Z"
+  },
+  {
+   "n": 39,
+   "quando_utc": "2026-12-23T15:00:00Z"
+  },
+  {
+   "n": 40,
+   "quando_utc": "2026-12-23T21:00:00Z"
+  },
+  {
+   "n": 41,
+   "quando_utc": "2026-12-24T15:00:00Z"
+  },
+  {
+   "n": 42,
+   "quando_utc": "2026-12-24T21:00:00Z"
+  },
+  {
+   "n": 43,
+   "quando_utc": "2026-12-25T15:00:00Z"
   }
  ],
  "faltam_agendar_em_ordem": [
-  35,
-  36,
-  37,
-  39,
-  40,
-  41,
-  42,
-  43,
   44,
   45,
   46,
@@ -148,6 +164,25 @@
   87,
   88
  ],
- "verificar": "Produto 06 (09/12 18h) pode ter saido; conferir antes de reagendar",
- "obs": "Facebook limitou a frequencia de agendamento (anti-spam) em 10/12 ~01h UTC; agendar no maximo ~10 por vez"
+ "verificar": "Produto 06 publicado em 09/12 20:58Z (confirmado 11/12)",
+ "obs": "Facebook limitou a frequencia de agendamento (anti-spam) em 10/12 ~01h UTC; agendar no maximo ~10 por vez",
+ "publicados": [
+  {
+   "n": 1,
+   "quando_utc": "2026-12-08T14:57Z"
+  },
+  {
+   "n": 6,
+   "quando_utc": "2026-12-09T20:58Z"
+  },
+  {
+   "n": 4,
+   "quando_utc": "2026-12-10T15:00Z"
+  },
+  {
+   "n": 5,
+   "quando_utc": "2026-12-10T21:00Z"
+  }
+ ],
+ "proximo": "Produto 44 em 2026-12-25T21:00:00Z, depois 2 por dia (15:00Z e 21:00Z)"
 }
